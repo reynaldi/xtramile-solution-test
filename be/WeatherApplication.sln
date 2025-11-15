@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherApplication.Api", "WeatherApplication.Api\WeatherApplication.Api.csproj", "{65F4474F-5547-4C29-98C3-E270502FD851}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WeatherApplication.Api.Tests", "WeatherApplication.Api.Tests\WeatherApplication.Api.Tests.csproj", "{988CE9C5-D0CE-4E2A-9A84-78939C22887E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{65F4474F-5547-4C29-98C3-E270502FD851}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{65F4474F-5547-4C29-98C3-E270502FD851}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{65F4474F-5547-4C29-98C3-E270502FD851}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{65F4474F-5547-4C29-98C3-E270502FD851}.Release|Any CPU.Build.0 = Release|Any CPU
+		{988CE9C5-D0CE-4E2A-9A84-78939C22887E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{988CE9C5-D0CE-4E2A-9A84-78939C22887E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{988CE9C5-D0CE-4E2A-9A84-78939C22887E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{988CE9C5-D0CE-4E2A-9A84-78939C22887E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {DF0D2C69-84C4-446B-8057-59C0038643F6}
+	EndGlobalSection
+EndGlobal

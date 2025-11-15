@@ -1,0 +1,33 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      // --- Run & Debug the Web API ---
+      "name": "Launch WeatherApplication.Api",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-api",
+      "program": "${workspaceFolder}/be/WeatherApplication.Api/bin/Debug/net10.0/WeatherApplication.Api.dll",
+      "args": [],
+      "cwd": "${workspaceFolder}/be/WeatherApplication.Api",
+      "stopAtEntry": false,
+      "console": "internalConsole"
+    },
+    {
+      // --- Run Unit Tests in Debug Mode ---
+      "name": "Debug Tests (xUnit)",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build-tests",
+      "program": "dotnet",
+      "args": [
+        "test",
+        "${workspaceFolder}/be/WeatherApplication.Api.Tests",
+        "--no-build",
+        "--logger:trx"
+      ],
+      "cwd": "${workspaceFolder}/be/WeatherApplication.Api.Tests",
+      "console": "internalConsole"
+    }
+  ]
+}
